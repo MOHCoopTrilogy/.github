@@ -17,5 +17,5 @@
 
 <p align="center">
 Three campaigns in co-op · 13 multiplayer modes with friends or bots · an unlockable Armory · 445 challenges · HD visuals<br><br>
-<a href="https://github.com/MOHCoopTrilogy/releases"><b>Full details, screenshots &amp; how it works →</b></a> &nbsp;·&nbsp; <a href="https://discord.gg/Br9FDB3KU"><b>Discord</b></a>
+<a href="https://github.com/MOHCoopTrilogy/releases"><b>Full details, screenshots &amp; how it works →</b></a> &nbsp;·&nbsp; <a href="https://discord.gg/cVjMYPBFZ"><b>Discord</b></a>
 </p>
