@@ -28,6 +28,10 @@
 
 **[Everything about the mod →](https://github.com/MOHCoopTrilogy/releases)**
 
+### Want to contribute?
+
+We are accepting community-made skins, weapons, maps and more. Feel free to post what you've made on **[Discord](https://discord.gg/ukumnzBAhK)**. Please send only work that is your own, or that you have its author's permission to share. **Note:** no one gets paid, including the developer.
+
 ### Repositories
 
 | | |
