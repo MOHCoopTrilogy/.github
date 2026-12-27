@@ -11,7 +11,7 @@
 &nbsp;
 <a href="https://www.moddb.com/mods/medal-of-honor-ultimate-assault"><img src="https://img.shields.io/badge/ModDB-b8232f?style=for-the-badge" alt="ModDB page"></a>
 </p>
-<p align="center"><sub>Free · one ~3 MB installer · needs a GOG copy of MOH: Allied Assault War Chest · your original game is never touched</sub></p>
+<p align="center"><sub>Free · one ~3 MB installer · you need your own GOG copy of MOH: Allied Assault War Chest · your original game is never touched</sub></p>
 
 <table>
 <tr>
@@ -38,4 +38,6 @@
 
 Built on the [HaZardModding Coop Mod](https://github.com/HaZardModding/hzm-mohaa-coop-mod) and [OpenMoHAA](https://github.com/openmoh/openmohaa).
 
-<sub>Formerly MOH Coop Trilogy. Unofficial fan-made mod. Not affiliated with or endorsed by Electronic Arts.</sub>
+**You must own the games.** The mod does not include Allied Assault, Spearhead, Breakthrough, Frontline or European Assault, and we do not provide them, their disc images or keys. It needs your own GOG copy of [MOH: Allied Assault War Chest](https://www.gog.com/game/medal_of_honor_allied_assault_war_chest), and your own original disc for the Frontline and European Assault missions.
+
+<sub>Formerly MOH Coop Trilogy. Unofficial, free, non-commercial fan-made mod. Not affiliated with or endorsed by Electronic Arts; "Medal of Honor" and all game assets remain their owners' property. Rights holders: <a href="https://github.com/MOHCoopTrilogy/releases/issues">open an issue</a> and we will respond quickly.</sub>
